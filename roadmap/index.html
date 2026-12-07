@@ -3,85 +3,100 @@
 <title>Roadmap — Voimo</title><meta name="description" content="What just shipped, what we are building and what comes next. Voimo is built with its users: tell us what you want."><link rel="canonical" href="https://voimoapp.com/roadmap/">
 <meta property="og:title" content="Roadmap — Voimo"><meta property="og:description" content="What just shipped, what we are building and what comes next. Voimo is built with its users: tell us what you want."><meta property="og:type" content="website">
 <meta property="og:url" content="https://voimoapp.com/roadmap/"><meta property="og:image" content="https://voimoapp.com/assets/og-en.jpg"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#121014"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#ece4dc"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/instrument-sans-700-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/instrument-serif-400-italic.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:focus-visible{outline:3px solid #ffb547;outline-offset:3px;border-radius:6px}
-@font-face{font-family:Brico;font-weight:800;font-display:swap;src:url(/assets/bricolage-grotesque-latin-800-normal.woff2) format('woff2')}
-@font-face{font-family:Fig;font-weight:400;font-display:swap;src:url(/assets/figtree-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:Fig;font-weight:600;font-display:swap;src:url(/assets/figtree-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:Fig;font-weight:700;font-display:swap;src:url(/assets/figtree-latin-700-normal.woff2) format('woff2')}
-:root{--bg:#121014;--surface:#1c181b;--line:rgba(244,236,232,.09);--text:#f4ece8;--muted:#a39590;--accent:#ff7a3d;--accent2:#ffb547}
-*{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--bg)}
-body{margin:0;background:radial-gradient(90% 60% at 50% -10%,rgba(255,122,61,.18),transparent 65%),var(--bg);color:var(--text);font-family:Fig,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
-a{color:var(--accent2)}
-.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
-nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);font:800 24px Brico;letter-spacing:-.02em}
-.brand svg{width:36px;height:36px}
-.langs a{color:var(--muted);text-decoration:none;font-weight:600;font-size:14px;margin-left:14px}
-.langs a.on{color:var(--text)}
-h1,h2,h3{font-family:Brico,sans-serif;letter-spacing:-.02em;line-height:1.1}
-.hero{text-align:center;padding:56px 0 24px}
-.hero .mark{width:120px;height:120px;margin:0 auto 18px;filter:drop-shadow(0 18px 40px rgba(255,122,61,.35))}
-.hero h1{font-size:clamp(44px,8vw,84px);margin:0}
-.tag{font-size:clamp(20px,3vw,28px);font-weight:700;color:#e8dcd6;margin:14px 0 6px}
-.sub{color:var(--muted);font-size:18px;max-width:620px;margin:0 auto}
-.soon{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:28px 0 0}
-.pill{border:1px solid rgba(255,145,71,.35);background:rgba(255,122,61,.12);color:var(--accent2);border-radius:99px;padding:10px 18px;font-weight:700}
-.btn{display:inline-block;background:var(--accent);color:#1a0f0a;text-decoration:none;font-weight:700;border-radius:99px;padding:12px 22px;margin-top:22px}
-.phones{display:flex;gap:18px;justify-content:center;align-items:flex-end;padding:48px 0 20px;overflow:hidden}
-.phone{width:220px;flex:none;border-radius:36px;padding:8px;background:#2a2327;box-shadow:0 40px 80px -30px #000,0 0 0 1px rgba(255,255,255,.06)}
-.phone img{width:100%;display:block;border-radius:29px}
-.phone.big{width:250px}
-@media(max-width:760px){.phone:nth-child(1),.phone:nth-child(5){display:none}.phone{width:150px}.phone.big{width:180px}}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:40px 0}
-@media(max-width:860px){.features{grid-template-columns:1fr 1fr}}@media(max-width:560px){.features{grid-template-columns:1fr}}
-.card{background:rgba(28,24,27,.8);border:1px solid var(--line);border-radius:22px;padding:22px}
-.card .ico{font-size:26px}.card h3{font-size:20px;margin:10px 0 6px}.card p{color:var(--muted);margin:0}
-.private{text-align:center;padding:30px 0 50px}.private h2{font-size:clamp(28px,4vw,40px);margin:0 0 10px}.private p{color:var(--muted);max-width:640px;margin:0 auto}
-footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:14px}
-footer .links a{color:var(--muted);margin-right:16px}
-.doc{max-width:760px;margin:0 auto;padding:10px 22px 60px}
-.doc h1{font-size:clamp(32px,5vw,44px)}.doc h2{font-size:24px;margin-top:34px}.doc h3{font-size:19px}
-.doc p,.doc li{color:#e3d8d3}.doc li{margin:6px 0}
+@font-face{font-family:Sans;font-weight:400;font-display:swap;src:url(/assets/instrument-sans-400-normal.woff2) format('woff2')}
+@font-face{font-family:Sans;font-weight:500;font-display:swap;src:url(/assets/instrument-sans-500-normal.woff2) format('woff2')}
+@font-face{font-family:Sans;font-weight:600;font-display:swap;src:url(/assets/instrument-sans-600-normal.woff2) format('woff2')}
+@font-face{font-family:Sans;font-weight:700;font-display:swap;src:url(/assets/instrument-sans-700-normal.woff2) format('woff2')}
+@font-face{font-family:Serif;font-weight:400;font-style:normal;font-display:swap;src:url(/assets/instrument-serif-400-normal.woff2) format('woff2')}
+@font-face{font-family:Serif;font-weight:400;font-style:italic;font-display:swap;src:url(/assets/instrument-serif-400-italic.woff2) format('woff2')}
+:root{--page:#ece4dc;--bg:#f8f3ee;--card:#fffcf9;--ink:#1d1517;--muted:#6e615c;--line:rgba(29,21,23,.11);--accent:#d9531a;--peach:#ffe3d1;--peach2:#fff1e7}
+*{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--page)}
+body{margin:0;background:var(--page);color:var(--ink);font-family:Sans,system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;padding:18px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+a{color:var(--accent)}
+.frame{max-width:1240px;margin:0 auto;background:var(--bg);border-radius:30px;overflow:hidden}
+.wrap{max-width:1120px;margin:0 auto;padding:0 40px}
+h1,h2,h3{font-family:Sans,sans-serif;font-weight:700;letter-spacing:-.035em;line-height:1}
+h1 em,h2 em{font-family:Serif,serif;font-weight:400;font-style:italic;letter-spacing:-.01em;color:var(--accent)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:24px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700;font-size:22px;letter-spacing:-.02em}
+.brand svg{width:32px;height:32px}
+.menu{display:flex;gap:34px}.menu a{color:var(--ink);opacity:.72;text-decoration:none;font-weight:500;font-size:15px}.menu a.on,.menu a:hover{opacity:1}
+.navr{display:flex;align-items:center;gap:16px}
+.langs a{color:var(--muted);text-decoration:none;font-weight:600;font-size:13px;margin-left:10px}.langs a.on{color:var(--ink)}
+.pill{display:inline-block;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;border-radius:99px;padding:9px 18px;font-weight:600;font-size:15px}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;border-radius:99px;padding:14px 26px;font-size:16px}
+.btn.light{background:none;color:var(--ink);border:1.5px solid var(--ink)}
+@media(max-width:900px){nav{flex-wrap:wrap}.menu{order:3;width:100%;gap:22px;overflow-x:auto}.navr .pill{display:none}}
+/* home hero */
+.hero{position:relative;padding:34px 0 0}
+.hero h1{font-size:clamp(54px,8.6vw,112px);margin:0;max-width:720px}
+.hero h1 em{display:block;font-size:1.1em;line-height:.95}
+.panel{position:relative;margin:34px 24px 24px;background:var(--peach);border-radius:24px;padding:44px 48px;min-height:330px;overflow:hidden}
+.panel p{font-size:19px;line-height:1.5;max-width:500px;margin:0}
+.panel .btn{margin-top:26px}
+.stores{display:flex;align-items:center;gap:12px;margin-top:34px;font-size:14px;color:var(--ink)}
+.stores span.chip{border:1.5px solid var(--ink);border-radius:99px;padding:6px 14px;font-weight:600}
+.swoosh{position:absolute;right:-20px;bottom:-10px;width:820px;color:#e7b89a;pointer-events:none}
+.heroPhone{position:absolute;right:90px;top:70px;z-index:2}
+.phone{position:relative;width:290px;aspect-ratio:9/19.5;border-radius:50px;background:linear-gradient(145deg,#4b4347,#161216);padding:10px;box-shadow:0 50px 90px -34px rgba(60,30,15,.55),inset 0 0 0 2px rgba(255,255,255,.12)}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:41px;display:block}
+.phone::after{content:"";position:absolute;top:21px;left:50%;transform:translateX(-50%);width:88px;height:26px;border-radius:20px;background:#000}
+@media(max-width:980px){.heroPhone{position:static;display:flex;justify-content:center;margin:30px 0 0}.panel{margin:30px 12px 12px;padding:32px 26px}.swoosh{display:none}}
+/* sections */
+section.sec{padding:70px 0}
+.sec h2{font-size:clamp(34px,4.6vw,56px);margin:0 0 14px}
+.lead{color:var(--muted);font-size:19px;max-width:640px;margin:0}
+.center{text-align:center}.center .lead{margin:0 auto}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+@media(max-width:900px){.grid3{grid-template-columns:1fr 1fr}}@media(max-width:600px){.grid3{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+.card .ico{font-size:24px}.card h3{font-size:21px;margin:12px 0 8px;letter-spacing:-.02em}.card p{color:var(--muted);margin:0}
+.shots{display:flex;gap:22px;justify-content:center;align-items:flex-end;padding:50px 0 0;overflow:hidden}
+.shots .phone{width:210px;flex:none}.shots .phone.big{width:250px}
+@media(max-width:800px){.shots .phone:nth-child(1),.shots .phone:nth-child(5){display:none}.shots .phone{width:150px}.shots .phone.big{width:180px}}
+.soft{background:var(--peach2);border-radius:26px;margin:0 24px;padding:60px 0}
+/* page headers */
+.ph{padding:50px 0 20px}.ph h1{font-size:clamp(44px,7vw,88px);margin:0;max-width:900px}
+.ph .lead{margin-top:18px}
+/* features */
+.frow{display:grid;grid-template-columns:1fr 320px;gap:70px;align-items:center;padding:56px 0;border-top:1px solid var(--line)}
+.frow.flip{grid-template-columns:320px 1fr}.frow.flip .fshot{order:-1}
+.ftext h2{font-size:clamp(30px,3.6vw,44px);margin:0 0 10px}.fintro{color:var(--muted);font-size:19px;margin:0 0 16px}
+.ftext ul,.plan ul,.fsec ul{margin:0;padding-left:20px}.ftext li,.plan li,.fsec li{margin:8px 0}
+.fshot{display:flex;justify-content:center;position:relative}
+.fshot::before{content:"";position:absolute;inset:6% -6%;border-radius:40px;background:var(--peach)}
+.fshot .phone{width:270px}
+.fwide{margin:20px 0 60px}.fwide h2{font-size:32px;margin:0 0 8px}.fwide>p{color:var(--muted);margin:0 0 10px}
+@media(max-width:860px){.frow,.frow.flip{grid-template-columns:1fr;gap:34px}.frow.flip .fshot{order:0}.fshot .phone{width:230px}}
+.tagsoon{display:inline-block;font-size:12px;font-weight:700;color:var(--accent);border:1px solid rgba(217,83,26,.4);border-radius:99px;padding:1px 8px;margin-left:6px;vertical-align:1px}
+/* pricing */
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}@media(max-width:760px){.plans{grid-template-columns:1fr}}
+.plan h2{font-size:24px;margin:0}.plan .price{font:700 56px Sans;letter-spacing:-.04em;margin:14px 0 0}.plan .per{color:var(--muted);margin:2px 0 18px}
+.plan.prem{background:var(--peach);border-color:transparent}
+.small{color:var(--muted);margin:18px 0 0}
+.faq{max-width:780px;padding:60px 0 70px}.faq h2{font-size:40px}
+.faq details{border-top:1px solid var(--line);padding:18px 0}.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{font-weight:600;font-size:18px;cursor:pointer;list-style:none}.faq summary::after{content:"+";float:right;font-size:22px;line-height:1}
+.faq details[open] summary::after{content:"–"}.faq p{color:var(--muted);margin:10px 0 0}
+/* roadmap */
+.cols{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}@media(max-width:980px){.cols{grid-template-columns:1fr 1fr}}@media(max-width:560px){.cols{grid-template-columns:1fr}}
+.col h2{font-size:22px;margin:0;display:flex;align-items:center;gap:9px;letter-spacing:-.02em}.col .when{color:var(--muted);font-size:14px;margin:6px 0 12px}
+.col ul{list-style:none;margin:0;padding:0}.col li{padding:10px 0;border-top:1px solid var(--line)}
+.col.now{background:var(--peach)}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}.d0{background:#2f9e5b}.d1{background:var(--accent)}.d2{background:#e8a53a}.d3{background:#a99c96}
+/* about + legal */
+.about{max-width:780px;padding-bottom:70px}.about p{font-size:19px}.about h2{font-size:34px;margin:44px 0 12px}.about li{margin:8px 0}
+.doc{max-width:780px;margin:0 auto;padding:20px 40px 70px}
+.doc h1{font-size:clamp(36px,5vw,52px)}.doc h2{font-size:26px;margin-top:36px}.doc h3{font-size:20px}.doc li{margin:6px 0}
 .doclangs{margin:6px 0 10px}.doclangs a{margin-right:14px;font-weight:600}
-.right{display:flex;align-items:center;gap:22px}
-.menu{display:flex;gap:20px;align-items:center}
-.menu a{color:var(--muted);text-decoration:none;font-weight:600;font-size:15px}.menu a.on,.menu a:hover{color:var(--text)}
-@media(max-width:760px){nav{flex-wrap:wrap;row-gap:10px}.right{display:contents}.langs{order:2}.menu{order:3;width:100%;gap:16px;overflow-x:auto;padding-bottom:4px}}
-.page-h{text-align:center;padding:44px 0 8px}.page-h h1{font-size:clamp(36px,6vw,58px);margin:0}
-.lead{color:var(--muted);font-size:19px;max-width:680px;margin:14px auto 0}
-.band{text-align:center;padding:36px 0}.band h2{font-size:clamp(26px,4vw,38px);margin:0 0 10px}.band p{color:var(--muted);max-width:660px;margin:0 auto}
-.btn.ghost{background:none;color:var(--text);border:1px solid var(--line);margin-left:8px}
-.fsecs{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:30px 0 50px}@media(max-width:760px){.fsecs{grid-template-columns:1fr}}
-.fsec h2{font-size:24px;margin:0 0 4px}.fsec>p{color:var(--muted);margin:0 0 10px}
-.fsec ul,.plan ul{margin:0;padding-left:20px}.fsec li,.plan li{margin:7px 0;color:#e3d8d3}
-.frows{padding:20px 0 50px}
-.frow{display:grid;grid-template-columns:1fr 300px;gap:56px;align-items:center;padding:44px 0;border-bottom:1px solid var(--line)}
-.frow.flip{grid-template-columns:300px 1fr}.frow.flip .fshot{order:-1}
-.ftext h2{font-size:clamp(26px,3.4vw,36px);margin:0 0 6px}.fintro{color:var(--muted);font-size:18px;margin:0 0 14px}
-.ftext ul{margin:0;padding-left:20px}.ftext li{margin:8px 0;color:#e3d8d3}
-.fshot{position:relative;display:flex;justify-content:center}
-.fshot::before{content:"";position:absolute;inset:8% -10%;background:radial-gradient(closest-side,rgba(255,122,61,.28),transparent);filter:blur(10px);z-index:-1}
-.fshot .phone{width:260px}
-.fwide{margin-top:40px}
-@media(max-width:760px){.frow,.frow.flip{grid-template-columns:1fr;gap:26px;padding:34px 0}.frow.flip .fshot{order:0}.fshot .phone{width:220px}}
-.tagsoon{display:inline-block;font-size:12px;font-weight:700;color:var(--accent2);border:1px solid rgba(255,181,71,.4);border-radius:99px;padding:1px 8px;margin-left:6px;vertical-align:1px}
-.plans{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:30px 0 10px;max-width:900px;margin:0 auto}@media(max-width:700px){.plans{grid-template-columns:1fr}}
-.plan h2{font-size:22px;margin:0}.plan .price{font:800 46px Brico;margin:10px 0 0;color:var(--text)}.plan .per{color:var(--muted);margin:0 0 16px}
-.plan.prem{border-color:rgba(255,122,61,.55);background:linear-gradient(160deg,rgba(255,122,61,.16),rgba(28,24,27,.85) 55%)}
-.small{color:var(--muted);text-align:center;margin:10px auto 0;max-width:720px}
-.faq{max-width:760px;margin:0 auto;padding:30px 0 50px}.faq h2{font-size:28px}
-.faq details{border:1px solid var(--line);border-radius:16px;padding:14px 18px;margin:10px 0;background:rgba(28,24,27,.6)}
-.faq summary{font-weight:700;cursor:pointer}.faq p{color:var(--muted);margin:10px 0 0}
-.cols{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:30px 0 20px}@media(max-width:980px){.cols{grid-template-columns:1fr 1fr}}@media(max-width:560px){.cols{grid-template-columns:1fr}}
-.col h2{font-size:21px;margin:0;display:flex;align-items:center;gap:8px}.col .when{color:var(--muted);font-size:14px;margin:4px 0 12px}
-.col ul{list-style:none;margin:0;padding:0}.col li{padding:9px 0;border-top:1px solid var(--line);color:#e3d8d3}
-.dot{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
-.d0{background:#5bd68a}.d1{background:var(--accent)}.d2{background:var(--accent2)}.d3{background:var(--muted)}
-.about{max-width:760px;margin:0 auto;padding:10px 22px 50px}.about p{color:#e3d8d3;font-size:18px}
-.about ul{padding-left:20px}.about li{margin:7px 0;color:#e3d8d3}
-</style></head><body><nav class="wrap"><a class="brand" href="/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+footer{border-top:1px solid var(--line);padding:34px 0 40px;color:var(--muted);font-size:14px;margin-top:30px}
+footer .links a{color:var(--ink);opacity:.75;margin-right:18px;text-decoration:none}footer .links a:hover{opacity:1}
+@media(max-width:600px){body{padding:8px}.frame{border-radius:22px}.wrap,.doc{padding:0 20px}.soft{margin:0 8px}}
+</style></head><body><div class="frame"><div class="wrap"><nav><a class="brand" href="/"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
   
   <defs><linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff7a3d"/><stop offset="1" stop-color="#ffb547"/></linearGradient></defs>
   <circle cx="50" cy="50" r="43" fill="none" stroke="url(#ring)" stroke-width="5"/>
@@ -96,9 +111,10 @@ footer .links a{color:var(--muted);margin-right:16px}
   </g>
 </svg>
 <span>Voimo</span></a>
-  <div class="right"><div class="menu"><a href="/features/" class="">Features</a><a href="/pricing/" class="">Pricing</a><a href="/roadmap/" class="on">Roadmap</a><a href="/about/" class="">About</a></div>
-  <div class="langs"><a href="/roadmap/" class="on">EN</a><a href="/fi/roadmap/" class="">FI</a></div></div></nav><main class="wrap"><section class="page-h"><h1>Roadmap</h1><p class="lead">What just shipped, what we are building and what comes next. Voimo is built with its users: tell us what you want.</p></section>
-    <section class="cols"><div class="card col"><h2><span class="dot d0"></span>Just shipped</h2><p class="when">December 2026</p><ul><li>Barcode scanner on iPhone and Android</li><li>Finnish store products first in search</li><li>Live workout in the Dynamic Island and lock screen</li><li>Recipe library, week plans and shopping list</li><li>Log foods in pieces, with suggested amounts</li><li>Fiber tracking with a daily target</li><li>Import workouts from your notes</li><li>iPhone app in testing</li></ul></div><div class="card col"><h2><span class="dot d1"></span>Building now</h2><p class="when">Next few weeks</p><ul><li>AI coach chat</li><li>AI import from a photo</li><li>“What can I make?” from your fridge</li><li>Premium and payments</li></ul></div><div class="card col"><h2><span class="dot d2"></span>Next</h2><p class="when">Early 2027</p><ul><li>Public launch on Google Play and the App Store</li><li>Founding-member offer</li><li>Weekly AI check-in</li><li>Exercise swaps when a machine is busy</li></ul></div><div class="card col"><h2><span class="dot d3"></span>Ideas</h2><p class="when">Tell us what matters most</p><ul><li>Photo food logging</li><li>Program library (5/3/1, Upper/Lower…)</li><li>Progress photos</li><li>Share with your personal trainer</li><li>Export to PDF for a coach or doctor</li><li>Notes per exercise</li><li>Sleep and stress sessions</li><li>Restaurant and takeaway guide</li></ul></div></section>
-    <section class="band"><h2>What should we build next?</h2><p>Vote for an idea or suggest your own. Every message is read.</p><a class="btn" href="mailto:hello.voimo@gmail.com?subject=Voimo%20idea">Send a suggestion</a></section></main><footer><div class="wrap"><div class="links"><a href="/features/">Features</a><a href="/pricing/">Pricing</a><a href="/roadmap/">Roadmap</a><a href="/about/">About</a></div>
-  <div class="links" style="margin-top:8px"><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="/health/">Health & safety</a></div>
-  <p>Contact: <a href="mailto:hello.voimo@gmail.com">hello.voimo@gmail.com</a> · © 2026 Voimo · Jimmy Anders Holmi, Helsinki</p></div></footer></body></html>
+  <div class="menu"><a href="/features/" class="">Features</a><a href="/pricing/" class="">Pricing</a><a href="/roadmap/" class="on">Roadmap</a><a href="/about/" class="">About</a></div>
+  <div class="navr"><div class="langs"><a href="/roadmap/" class="on">EN</a><a href="/fi/roadmap/" class="">FI</a></div>
+  <a class="pill" href="mailto:hello.voimo@gmail.com?subject=Notify%20me%20when%20Voimo%20launches">Get the app</a></div></nav></div><main class="wrap"><section class="ph"><h1>Built <em>in the open</em></h1><p class="lead">What just shipped, what we are building and what comes next. Voimo is built with its users: tell us what you want.</p></section>
+    <div class="cols"><div class="card col"><h2><span class="dot d0"></span>Just shipped</h2><p class="when">December 2026</p><ul><li>Barcode scanner on iPhone and Android</li><li>Finnish store products first in search</li><li>Live workout in the Dynamic Island and lock screen</li><li>Recipe library, week plans and shopping list</li><li>Log foods in pieces, with suggested amounts</li><li>Fiber tracking with a daily target</li><li>Import workouts from your notes</li><li>iPhone app in testing</li></ul></div><div class="card col now"><h2><span class="dot d1"></span>Building now</h2><p class="when">Next few weeks</p><ul><li>AI coach chat</li><li>AI import from a photo</li><li>“What can I make?” from your fridge</li><li>Premium and payments</li></ul></div><div class="card col"><h2><span class="dot d2"></span>Next</h2><p class="when">Early 2027</p><ul><li>Public launch on Google Play and the App Store</li><li>Founding-member offer</li><li>Weekly AI check-in</li><li>Exercise swaps when a machine is busy</li></ul></div><div class="card col"><h2><span class="dot d3"></span>Ideas</h2><p class="when">Tell us what matters most</p><ul><li>Photo food logging</li><li>Program library (5/3/1, Upper/Lower…)</li><li>Progress photos</li><li>Share with your personal trainer</li><li>Export to PDF for a coach or doctor</li><li>Notes per exercise</li><li>Sleep and stress sessions</li><li>Restaurant and takeaway guide</li></ul></div></div>
+    <section class="sec center"><h2>What should we build <em>next?</em></h2><p class="lead">Vote for an idea or suggest your own. Every message is read.</p><p style="margin-top:26px"><a class="btn" href="mailto:hello.voimo@gmail.com?subject=Voimo%20idea">Send a suggestion</a></p></section></main><footer><div class="wrap"><div class="links"><a href="/features/">Features</a><a href="/pricing/">Pricing</a><a href="/roadmap/">Roadmap</a><a href="/about/">About</a></div>
+  <div class="links" style="margin-top:10px"><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="/health/">Health & safety</a></div>
+  <p>Contact: <a href="mailto:hello.voimo@gmail.com">hello.voimo@gmail.com</a> · © 2026 Voimo · Jimmy Anders Holmi, Helsinki</p></div></footer></div></body></html>
